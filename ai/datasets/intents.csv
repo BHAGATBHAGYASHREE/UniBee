@@ -1,0 +1,1201 @@
+question_id,question,intent,split,data_source
+1,apply for admission?,Admission,train,synthetic
+2,Could you explain apply for admission to me?,Admission,train,synthetic
+3,need help with apply for admission asap,Admission,train,synthetic
+4,My parents asked me to find out about apply for admission. Can you help?,Admission,train,synthetic
+5,how do i check aply for admission,Admission,train,synthetic
+6,entry requirements?,Admission,train,synthetic
+7,Could you explain entry requirements to me?,Admission,train,synthetic
+8,got details on entry requirements?,Admission,train,synthetic
+9,"As a new student, what should I know about entry requirements before joining?",Admission,train,synthetic
+10,tell me about etry requirements,Admission,train,synthetic
+11,any news on application form,Admission,train,synthetic
+12,Where can I learn about application form?,Admission,train,synthetic
+13,hey how does application form work,Admission,train,synthetic
+14,My parents asked me to find out about application form. Can you help?,Admission,train,synthetic
+15,where do i find applicatin form,Admission,train,synthetic
+16,any news on admission documents,Admission,train,synthetic
+17,Please share information on admission documents.,Admission,train,synthetic
+18,need help with admission documents asap,Admission,train,synthetic
+19,"As a new student, what should I know about admission documents before joining?",Admission,train,synthetic
+20,where do i find admssion documents,Admission,train,synthetic
+21,what about entrance test,Admission,train,synthetic
+22,I would appreciate details regarding entrance test.,Admission,train,synthetic
+23,can u tell me about entrance test,Admission,train,synthetic
+24,My parents asked me to find out about entrance test. Can you help?,Admission,train,synthetic
+25,looking for entranc test,Admission,train,synthetic
+26,application deadline?,Admission,train,synthetic
+27,Could you explain application deadline to me?,Admission,train,synthetic
+28,got details on application deadline?,Admission,train,synthetic
+29,"As a new student, what should I know about application deadline before joining?",Admission,train,synthetic
+30,looking for appliction deadline,Admission,train,synthetic
+31,what about transfer admission,Admission,train,synthetic
+32,Could you explain transfer admission to me?,Admission,train,synthetic
+33,got details on transfer admission?,Admission,train,synthetic
+34,"As a new student, what should I know about transfer admission before joining?",Admission,train,synthetic
+35,tell me about tranfer admission,Admission,train,synthetic
+36,what about admission interview,Admission,train,synthetic
+37,I would appreciate details regarding admission interview.,Admission,train,synthetic
+38,can u tell me about admission interview,Admission,train,synthetic
+39,"As a new student, what should I know about admission interview before joining?",Admission,train,synthetic
+40,how do i check amission interview,Admission,train,synthetic
+41,what about eligibility for admission,Admission,train,synthetic
+42,Could you explain eligibility for admission to me?,Admission,train,synthetic
+43,can u tell me about eligibility for admission,Admission,train,synthetic
+44,"As a new student, what should I know about eligibility for admission before joining?",Admission,train,synthetic
+45,looking for eligibiity for admission,Admission,train,synthetic
+46,admission counselling info pls,Admission,train,synthetic
+47,I would appreciate details regarding admission counselling.,Admission,train,synthetic
+48,can u tell me about admission counselling,Admission,train,synthetic
+49,Is there an official guide I can check for updates about admission counselling?,Admission,train,synthetic
+50,how do i check admisson counselling,Admission,train,synthetic
+51,what about online application,Admission,train,synthetic
+52,Could you explain online application to me?,Admission,train,synthetic
+53,can u tell me about online application,Admission,train,synthetic
+54,My parents asked me to find out about online application. Can you help?,Admission,train,synthetic
+55,where do i find onine application,Admission,train,synthetic
+56,international admission info pls,Admission,train,synthetic
+57,I would appreciate details regarding international admission.,Admission,train,synthetic
+58,can u tell me about international admission,Admission,train,synthetic
+59,Is there an official guide I can check for updates about international admission?,Admission,train,synthetic
+60,how do i check iternational admission,Admission,train,synthetic
+61,application status?,Admission,train,synthetic
+62,I would appreciate details regarding application status.,Admission,train,synthetic
+63,got details on application status?,Admission,train,synthetic
+64,Is there an official guide I can check for updates about application status?,Admission,train,synthetic
+65,how do i check aplication status,Admission,train,synthetic
+66,what about admission rounds,Admission,train,synthetic
+67,Where can I learn about admission rounds?,Admission,train,synthetic
+68,got details on admission rounds?,Admission,train,synthetic
+69,Who can explain admission rounds to someone planning to study here?,Admission,train,synthetic
+70,how do i check admissio rounds,Admission,train,synthetic
+71,what about admission waitlist,Admission,validation,synthetic
+72,Where can I learn about admission waitlist?,Admission,validation,synthetic
+73,can u tell me about admission waitlist,Admission,validation,synthetic
+74,Is there an official guide I can check for updates about admission waitlist?,Admission,validation,synthetic
+75,where do i find admissin waitlist,Admission,validation,synthetic
+76,what about entrance scores,Admission,validation,synthetic
+77,Where can I learn about entrance scores?,Admission,validation,synthetic
+78,can u tell me about entrance scores,Admission,validation,synthetic
+79,Who can explain entrance scores to someone planning to study here?,Admission,validation,synthetic
+80,tell me about etrance scores,Admission,validation,synthetic
+81,application corrections?,Admission,validation,synthetic
+82,Where can I learn about application corrections?,Admission,validation,synthetic
+83,can u tell me about application corrections,Admission,validation,synthetic
+84,Who can explain application corrections to someone planning to study here?,Admission,validation,synthetic
+85,tell me about applicatio corrections,Admission,validation,synthetic
+86,admission quotas info pls,Admission,test,synthetic
+87,Please share information on admission quotas.,Admission,test,synthetic
+88,got details on admission quotas?,Admission,test,synthetic
+89,Is there an official guide I can check for updates about admission quotas?,Admission,test,synthetic
+90,tell me about amission quotas,Admission,test,synthetic
+91,what about application withdrawal,Admission,test,synthetic
+92,I would appreciate details regarding application withdrawal.,Admission,test,synthetic
+93,hey how does application withdrawal work,Admission,test,synthetic
+94,Is there an official guide I can check for updates about application withdrawal?,Admission,test,synthetic
+95,how do i check applicaion withdrawal,Admission,test,synthetic
+96,admission appeal info pls,Admission,test,synthetic
+97,Could you explain admission appeal to me?,Admission,test,synthetic
+98,need help with admission appeal asap,Admission,test,synthetic
+99,My parents asked me to find out about admission appeal. Can you help?,Admission,test,synthetic
+100,looking for adission appeal,Admission,test,synthetic
+101,any news on course list,Courses,train,synthetic
+102,Where can I learn about course list?,Courses,train,synthetic
+103,need help with course list asap,Courses,train,synthetic
+104,My parents asked me to find out about course list. Can you help?,Courses,train,synthetic
+105,tell me about cours list,Courses,train,synthetic
+106,what about degree options,Courses,train,synthetic
+107,Please share information on degree options.,Courses,train,synthetic
+108,hey how does degree options work,Courses,train,synthetic
+109,"As a new student, what should I know about degree options before joining?",Courses,train,synthetic
+110,looking for degee options,Courses,train,synthetic
+111,any news on course duration,Courses,train,synthetic
+112,Could you explain course duration to me?,Courses,train,synthetic
+113,can u tell me about course duration,Courses,train,synthetic
+114,"As a new student, what should I know about course duration before joining?",Courses,train,synthetic
+115,where do i find curse duration,Courses,train,synthetic
+116,academic programmes?,Courses,train,synthetic
+117,Where can I learn about academic programmes?,Courses,train,synthetic
+118,can u tell me about academic programmes,Courses,train,synthetic
+119,Who can explain academic programmes to someone planning to study here?,Courses,train,synthetic
+120,how do i check acadeic programmes,Courses,train,synthetic
+121,what about course syllabus,Courses,train,synthetic
+122,Please share information on course syllabus.,Courses,train,synthetic
+123,can u tell me about course syllabus,Courses,train,synthetic
+124,My parents asked me to find out about course syllabus. Can you help?,Courses,train,synthetic
+125,where do i find couse syllabus,Courses,train,synthetic
+126,what about elective subjects,Courses,train,synthetic
+127,Please share information on elective subjects.,Courses,train,synthetic
+128,got details on elective subjects?,Courses,train,synthetic
+129,"As a new student, what should I know about elective subjects before joining?",Courses,train,synthetic
+130,how do i check elctive subjects,Courses,train,synthetic
+131,part time courses?,Courses,train,synthetic
+132,I would appreciate details regarding part time courses.,Courses,train,synthetic
+133,hey how does part time courses work,Courses,train,synthetic
+134,My parents asked me to find out about part time courses. Can you help?,Courses,train,synthetic
+135,how do i check par time courses,Courses,train,synthetic
+136,engineering degree?,Courses,train,synthetic
+137,Could you explain engineering degree to me?,Courses,train,synthetic
+138,hey how does engineering degree work,Courses,train,synthetic
+139,My parents asked me to find out about engineering degree. Can you help?,Courses,train,synthetic
+140,tell me about enineering degree,Courses,train,synthetic
+141,what about online courses,Courses,train,synthetic
+142,Could you explain online courses to me?,Courses,train,synthetic
+143,can u tell me about online courses,Courses,train,synthetic
+144,Is there an official guide I can check for updates about online courses?,Courses,train,synthetic
+145,how do i check onlie courses,Courses,train,synthetic
+146,any news on course credits,Courses,train,synthetic
+147,Please share information on course credits.,Courses,train,synthetic
+148,can u tell me about course credits,Courses,train,synthetic
+149,Who can explain course credits to someone planning to study here?,Courses,train,synthetic
+150,how do i check coure credits,Courses,train,synthetic
+151,postgraduate programmes?,Courses,train,synthetic
+152,Could you explain postgraduate programmes to me?,Courses,train,synthetic
+153,got details on postgraduate programmes?,Courses,train,synthetic
+154,Is there an official guide I can check for updates about postgraduate programmes?,Courses,train,synthetic
+155,where do i find postgrauate programmes,Courses,train,synthetic
+156,course registration info pls,Courses,train,synthetic
+157,Could you explain course registration to me?,Courses,train,synthetic
+158,hey how does course registration work,Courses,train,synthetic
+159,"As a new student, what should I know about course registration before joining?",Courses,train,synthetic
+160,looking for coure registration,Courses,train,synthetic
+161,undergraduate degree?,Courses,train,synthetic
+162,Where can I learn about undergraduate degree?,Courses,train,synthetic
+163,can u tell me about undergraduate degree,Courses,train,synthetic
+164,My parents asked me to find out about undergraduate degree. Can you help?,Courses,train,synthetic
+165,where do i find undergradate degree,Courses,train,synthetic
+166,any news on course prerequisites,Courses,train,synthetic
+167,Please share information on course prerequisites.,Courses,train,synthetic
+168,can u tell me about course prerequisites,Courses,train,synthetic
+169,Is there an official guide I can check for updates about course prerequisites?,Courses,train,synthetic
+170,how do i check coure prerequisites,Courses,train,synthetic
+171,degree specializations?,Courses,validation,synthetic
+172,Please share information on degree specializations.,Courses,validation,synthetic
+173,hey how does degree specializations work,Courses,validation,synthetic
+174,"As a new student, what should I know about degree specializations before joining?",Courses,validation,synthetic
+175,tell me about degre specializations,Courses,validation,synthetic
+176,course availability?,Courses,validation,synthetic
+177,Where can I learn about course availability?,Courses,validation,synthetic
+178,can u tell me about course availability,Courses,validation,synthetic
+179,Who can explain course availability to someone planning to study here?,Courses,validation,synthetic
+180,where do i find coure availability,Courses,validation,synthetic
+181,any news on science programmes,Courses,validation,synthetic
+182,Please share information on science programmes.,Courses,validation,synthetic
+183,hey how does science programmes work,Courses,validation,synthetic
+184,My parents asked me to find out about science programmes. Can you help?,Courses,validation,synthetic
+185,tell me about sciece programmes,Courses,validation,synthetic
+186,course audit info pls,Courses,test,synthetic
+187,I would appreciate details regarding course audit.,Courses,test,synthetic
+188,got details on course audit?,Courses,test,synthetic
+189,Is there an official guide I can check for updates about course audit?,Courses,test,synthetic
+190,where do i find coure audit,Courses,test,synthetic
+191,any news on degree accreditation,Courses,test,synthetic
+192,Where can I learn about degree accreditation?,Courses,test,synthetic
+193,need help with degree accreditation asap,Courses,test,synthetic
+194,My parents asked me to find out about degree accreditation. Can you help?,Courses,test,synthetic
+195,tell me about dgree accreditation,Courses,test,synthetic
+196,what about diploma programmes,Courses,test,synthetic
+197,Could you explain diploma programmes to me?,Courses,test,synthetic
+198,hey how does diploma programmes work,Courses,test,synthetic
+199,Who can explain diploma programmes to someone planning to study here?,Courses,test,synthetic
+200,how do i check diploa programmes,Courses,test,synthetic
+201,fee structure?,Fees,train,synthetic
+202,Could you explain fee structure to me?,Fees,train,synthetic
+203,can u tell me about fee structure,Fees,train,synthetic
+204,"As a new student, what should I know about fee structure before joining?",Fees,train,synthetic
+205,how do i check fe structure,Fees,train,synthetic
+206,tuition costs info pls,Fees,train,synthetic
+207,Could you explain tuition costs to me?,Fees,train,synthetic
+208,can u tell me about tuition costs,Fees,train,synthetic
+209,"As a new student, what should I know about tuition costs before joining?",Fees,train,synthetic
+210,tell me about tuitin costs,Fees,train,synthetic
+211,fee payment info pls,Fees,train,synthetic
+212,I would appreciate details regarding fee payment.,Fees,train,synthetic
+213,need help with fee payment asap,Fees,train,synthetic
+214,My parents asked me to find out about fee payment. Can you help?,Fees,train,synthetic
+215,how do i check fe payment,Fees,train,synthetic
+216,what about hostel fees,Fees,train,synthetic
+217,Please share information on hostel fees.,Fees,train,synthetic
+218,can u tell me about hostel fees,Fees,train,synthetic
+219,Is there an official guide I can check for updates about hostel fees?,Fees,train,synthetic
+220,looking for hostl fees,Fees,train,synthetic
+221,tuition refund?,Fees,train,synthetic
+222,Could you explain tuition refund to me?,Fees,train,synthetic
+223,got details on tuition refund?,Fees,train,synthetic
+224,"As a new student, what should I know about tuition refund before joining?",Fees,train,synthetic
+225,how do i check tition refund,Fees,train,synthetic
+226,what about exam fees,Fees,train,synthetic
+227,Where can I learn about exam fees?,Fees,train,synthetic
+228,need help with exam fees asap,Fees,train,synthetic
+229,"As a new student, what should I know about exam fees before joining?",Fees,train,synthetic
+230,looking for eam fees,Fees,train,synthetic
+231,what about fee receipt,Fees,train,synthetic
+232,Where can I learn about fee receipt?,Fees,train,synthetic
+233,got details on fee receipt?,Fees,train,synthetic
+234,Is there an official guide I can check for updates about fee receipt?,Fees,train,synthetic
+235,looking for fe receipt,Fees,train,synthetic
+236,lab charges?,Fees,train,synthetic
+237,Where can I learn about lab charges?,Fees,train,synthetic
+238,need help with lab charges asap,Fees,train,synthetic
+239,"As a new student, what should I know about lab charges before joining?",Fees,train,synthetic
+240,how do i check lb charges,Fees,train,synthetic
+241,what about fee instalments,Fees,train,synthetic
+242,I would appreciate details regarding fee instalments.,Fees,train,synthetic
+243,can u tell me about fee instalments,Fees,train,synthetic
+244,Is there an official guide I can check for updates about fee instalments?,Fees,train,synthetic
+245,looking for fe instalments,Fees,train,synthetic
+246,late payment penalty info pls,Fees,train,synthetic
+247,I would appreciate details regarding late payment penalty.,Fees,train,synthetic
+248,hey how does late payment penalty work,Fees,train,synthetic
+249,"As a new student, what should I know about late payment penalty before joining?",Fees,train,synthetic
+250,where do i find lat payment penalty,Fees,train,synthetic
+251,what about library fees,Fees,train,synthetic
+252,Could you explain library fees to me?,Fees,train,synthetic
+253,hey how does library fees work,Fees,train,synthetic
+254,Is there an official guide I can check for updates about library fees?,Fees,train,synthetic
+255,looking for lirary fees,Fees,train,synthetic
+256,any news on course fees,Fees,train,synthetic
+257,Please share information on course fees.,Fees,train,synthetic
+258,got details on course fees?,Fees,train,synthetic
+259,"As a new student, what should I know about course fees before joining?",Fees,train,synthetic
+260,tell me about curse fees,Fees,train,synthetic
+261,any news on tuition increase,Fees,train,synthetic
+262,Could you explain tuition increase to me?,Fees,train,synthetic
+263,need help with tuition increase asap,Fees,train,synthetic
+264,My parents asked me to find out about tuition increase. Can you help?,Fees,train,synthetic
+265,how do i check tuiton increase,Fees,train,synthetic
+266,fee breakdown?,Fees,train,synthetic
+267,I would appreciate details regarding fee breakdown.,Fees,train,synthetic
+268,need help with fee breakdown asap,Fees,train,synthetic
+269,"As a new student, what should I know about fee breakdown before joining?",Fees,train,synthetic
+270,how do i check fe breakdown,Fees,train,synthetic
+271,any news on transport charges,Fees,validation,synthetic
+272,Could you explain transport charges to me?,Fees,validation,synthetic
+273,need help with transport charges asap,Fees,validation,synthetic
+274,Who can explain transport charges to someone planning to study here?,Fees,validation,synthetic
+275,how do i check trasport charges,Fees,validation,synthetic
+276,any news on tuition deposit,Fees,validation,synthetic
+277,Where can I learn about tuition deposit?,Fees,validation,synthetic
+278,got details on tuition deposit?,Fees,validation,synthetic
+279,"As a new student, what should I know about tuition deposit before joining?",Fees,validation,synthetic
+280,looking for tution deposit,Fees,validation,synthetic
+281,fee deadline info pls,Fees,validation,synthetic
+282,Where can I learn about fee deadline?,Fees,validation,synthetic
+283,need help with fee deadline asap,Fees,validation,synthetic
+284,My parents asked me to find out about fee deadline. Can you help?,Fees,validation,synthetic
+285,where do i find fe deadline,Fees,validation,synthetic
+286,admission fees?,Fees,test,synthetic
+287,Please share information on admission fees.,Fees,test,synthetic
+288,can u tell me about admission fees,Fees,test,synthetic
+289,My parents asked me to find out about admission fees. Can you help?,Fees,test,synthetic
+290,looking for admissio fees,Fees,test,synthetic
+291,what about annual tuition,Fees,test,synthetic
+292,Where can I learn about annual tuition?,Fees,test,synthetic
+293,can u tell me about annual tuition,Fees,test,synthetic
+294,"As a new student, what should I know about annual tuition before joining?",Fees,test,synthetic
+295,where do i find anual tuition,Fees,test,synthetic
+296,what about fee portal,Fees,test,synthetic
+297,I would appreciate details regarding fee portal.,Fees,test,synthetic
+298,hey how does fee portal work,Fees,test,synthetic
+299,Is there an official guide I can check for updates about fee portal?,Fees,test,synthetic
+300,where do i find fe portal,Fees,test,synthetic
+301,what about merit scholarships,Scholarship,train,synthetic
+302,Could you explain merit scholarships to me?,Scholarship,train,synthetic
+303,hey how does merit scholarships work,Scholarship,train,synthetic
+304,Is there an official guide I can check for updates about merit scholarships?,Scholarship,train,synthetic
+305,looking for meit scholarships,Scholarship,train,synthetic
+306,financial aid?,Scholarship,train,synthetic
+307,Could you explain financial aid to me?,Scholarship,train,synthetic
+308,got details on financial aid?,Scholarship,train,synthetic
+309,Is there an official guide I can check for updates about financial aid?,Scholarship,train,synthetic
+310,where do i find financal aid,Scholarship,train,synthetic
+311,scholarship eligibility?,Scholarship,train,synthetic
+312,Please share information on scholarship eligibility.,Scholarship,train,synthetic
+313,can u tell me about scholarship eligibility,Scholarship,train,synthetic
+314,Is there an official guide I can check for updates about scholarship eligibility?,Scholarship,train,synthetic
+315,where do i find sholarship eligibility,Scholarship,train,synthetic
+316,student grants?,Scholarship,train,synthetic
+317,Where can I learn about student grants?,Scholarship,train,synthetic
+318,need help with student grants asap,Scholarship,train,synthetic
+319,Who can explain student grants to someone planning to study here?,Scholarship,train,synthetic
+320,looking for sudent grants,Scholarship,train,synthetic
+321,what about scholarship renewal,Scholarship,train,synthetic
+322,Could you explain scholarship renewal to me?,Scholarship,train,synthetic
+323,need help with scholarship renewal asap,Scholarship,train,synthetic
+324,Is there an official guide I can check for updates about scholarship renewal?,Scholarship,train,synthetic
+325,looking for scholarhip renewal,Scholarship,train,synthetic
+326,scholarship form info pls,Scholarship,train,synthetic
+327,I would appreciate details regarding scholarship form.,Scholarship,train,synthetic
+328,can u tell me about scholarship form,Scholarship,train,synthetic
+329,My parents asked me to find out about scholarship form. Can you help?,Scholarship,train,synthetic
+330,where do i find scholarhip form,Scholarship,train,synthetic
+331,any news on sports scholarships,Scholarship,train,synthetic
+332,I would appreciate details regarding sports scholarships.,Scholarship,train,synthetic
+333,got details on sports scholarships?,Scholarship,train,synthetic
+334,"As a new student, what should I know about sports scholarships before joining?",Scholarship,train,synthetic
+335,looking for spots scholarships,Scholarship,train,synthetic
+336,any news on need based aid,Scholarship,train,synthetic
+337,Please share information on need based aid.,Scholarship,train,synthetic
+338,need help with need based aid asap,Scholarship,train,synthetic
+339,Who can explain need based aid to someone planning to study here?,Scholarship,train,synthetic
+340,where do i find ned based aid,Scholarship,train,synthetic
+341,any news on scholarship deadline,Scholarship,train,synthetic
+342,Please share information on scholarship deadline.,Scholarship,train,synthetic
+343,can u tell me about scholarship deadline,Scholarship,train,synthetic
+344,"As a new student, what should I know about scholarship deadline before joining?",Scholarship,train,synthetic
+345,looking for scholrship deadline,Scholarship,train,synthetic
+346,scholarship documents?,Scholarship,train,synthetic
+347,Where can I learn about scholarship documents?,Scholarship,train,synthetic
+348,need help with scholarship documents asap,Scholarship,train,synthetic
+349,My parents asked me to find out about scholarship documents. Can you help?,Scholarship,train,synthetic
+350,how do i check schoarship documents,Scholarship,train,synthetic
+351,scholarship amount?,Scholarship,train,synthetic
+352,Could you explain scholarship amount to me?,Scholarship,train,synthetic
+353,can u tell me about scholarship amount,Scholarship,train,synthetic
+354,Who can explain scholarship amount to someone planning to study here?,Scholarship,train,synthetic
+355,tell me about scholarshi amount,Scholarship,train,synthetic
+356,minority scholarships info pls,Scholarship,train,synthetic
+357,Please share information on minority scholarships.,Scholarship,train,synthetic
+358,can u tell me about minority scholarships,Scholarship,train,synthetic
+359,Who can explain minority scholarships to someone planning to study here?,Scholarship,train,synthetic
+360,where do i find minoity scholarships,Scholarship,train,synthetic
+361,any news on scholarship results,Scholarship,train,synthetic
+362,Where can I learn about scholarship results?,Scholarship,train,synthetic
+363,hey how does scholarship results work,Scholarship,train,synthetic
+364,"As a new student, what should I know about scholarship results before joining?",Scholarship,train,synthetic
+365,how do i check scholarhip results,Scholarship,train,synthetic
+366,any news on scholarship interview,Scholarship,train,synthetic
+367,Please share information on scholarship interview.,Scholarship,train,synthetic
+368,hey how does scholarship interview work,Scholarship,train,synthetic
+369,My parents asked me to find out about scholarship interview. Can you help?,Scholarship,train,synthetic
+370,where do i find scolarship interview,Scholarship,train,synthetic
+371,any news on grant applications,Scholarship,validation,synthetic
+372,Please share information on grant applications.,Scholarship,validation,synthetic
+373,need help with grant applications asap,Scholarship,validation,synthetic
+374,Who can explain grant applications to someone planning to study here?,Scholarship,validation,synthetic
+375,where do i find gran applications,Scholarship,validation,synthetic
+376,any news on financial aid office,Scholarship,validation,synthetic
+377,Please share information on financial aid office.,Scholarship,validation,synthetic
+378,got details on financial aid office?,Scholarship,validation,synthetic
+379,Is there an official guide I can check for updates about financial aid office?,Scholarship,validation,synthetic
+380,looking for finacial aid office,Scholarship,validation,synthetic
+381,scholarship selection info pls,Scholarship,validation,synthetic
+382,Where can I learn about scholarship selection?,Scholarship,validation,synthetic
+383,need help with scholarship selection asap,Scholarship,validation,synthetic
+384,Who can explain scholarship selection to someone planning to study here?,Scholarship,validation,synthetic
+385,looking for scolarship selection,Scholarship,validation,synthetic
+386,any news on government scholarships,Scholarship,test,synthetic
+387,I would appreciate details regarding government scholarships.,Scholarship,test,synthetic
+388,need help with government scholarships asap,Scholarship,test,synthetic
+389,Is there an official guide I can check for updates about government scholarships?,Scholarship,test,synthetic
+390,tell me about governmen scholarships,Scholarship,test,synthetic
+391,any news on scholarship disbursement,Scholarship,test,synthetic
+392,Where can I learn about scholarship disbursement?,Scholarship,test,synthetic
+393,can u tell me about scholarship disbursement,Scholarship,test,synthetic
+394,Who can explain scholarship disbursement to someone planning to study here?,Scholarship,test,synthetic
+395,how do i check schlarship disbursement,Scholarship,test,synthetic
+396,financial aid requirements?,Scholarship,test,synthetic
+397,Please share information on financial aid requirements.,Scholarship,test,synthetic
+398,got details on financial aid requirements?,Scholarship,test,synthetic
+399,Is there an official guide I can check for updates about financial aid requirements?,Scholarship,test,synthetic
+400,where do i find financia aid requirements,Scholarship,test,synthetic
+401,semester exams?,Examination,train,synthetic
+402,Where can I learn about semester exams?,Examination,train,synthetic
+403,got details on semester exams?,Examination,train,synthetic
+404,Who can explain semester exams to someone planning to study here?,Examination,train,synthetic
+405,tell me about semeste exams,Examination,train,synthetic
+406,exam timetable info pls,Examination,train,synthetic
+407,Please share information on exam timetable.,Examination,train,synthetic
+408,hey how does exam timetable work,Examination,train,synthetic
+409,Is there an official guide I can check for updates about exam timetable?,Examination,train,synthetic
+410,where do i find exm timetable,Examination,train,synthetic
+411,examination schedule info pls,Examination,train,synthetic
+412,Where can I learn about examination schedule?,Examination,train,synthetic
+413,got details on examination schedule?,Examination,train,synthetic
+414,My parents asked me to find out about examination schedule. Can you help?,Examination,train,synthetic
+415,where do i find examiation schedule,Examination,train,synthetic
+416,exam results info pls,Examination,train,synthetic
+417,Could you explain exam results to me?,Examination,train,synthetic
+418,got details on exam results?,Examination,train,synthetic
+419,Is there an official guide I can check for updates about exam results?,Examination,train,synthetic
+420,where do i find exa results,Examination,train,synthetic
+421,any news on exam hall ticket,Examination,train,synthetic
+422,Please share information on exam hall ticket.,Examination,train,synthetic
+423,can u tell me about exam hall ticket,Examination,train,synthetic
+424,"As a new student, what should I know about exam hall ticket before joining?",Examination,train,synthetic
+425,tell me about exm hall ticket,Examination,train,synthetic
+426,exam registration?,Examination,train,synthetic
+427,Please share information on exam registration.,Examination,train,synthetic
+428,can u tell me about exam registration,Examination,train,synthetic
+429,Who can explain exam registration to someone planning to study here?,Examination,train,synthetic
+430,tell me about eam registration,Examination,train,synthetic
+431,what about exam seating,Examination,train,synthetic
+432,Please share information on exam seating.,Examination,train,synthetic
+433,need help with exam seating asap,Examination,train,synthetic
+434,My parents asked me to find out about exam seating. Can you help?,Examination,train,synthetic
+435,looking for exm seating,Examination,train,synthetic
+436,what about practical exams,Examination,train,synthetic
+437,Please share information on practical exams.,Examination,train,synthetic
+438,need help with practical exams asap,Examination,train,synthetic
+439,Who can explain practical exams to someone planning to study here?,Examination,train,synthetic
+440,tell me about practcal exams,Examination,train,synthetic
+441,exam rules info pls,Examination,train,synthetic
+442,Could you explain exam rules to me?,Examination,train,synthetic
+443,hey how does exam rules work,Examination,train,synthetic
+444,Is there an official guide I can check for updates about exam rules?,Examination,train,synthetic
+445,tell me about eam rules,Examination,train,synthetic
+446,exam centre?,Examination,train,synthetic
+447,Could you explain exam centre to me?,Examination,train,synthetic
+448,can u tell me about exam centre,Examination,train,synthetic
+449,My parents asked me to find out about exam centre. Can you help?,Examination,train,synthetic
+450,how do i check eam centre,Examination,train,synthetic
+451,any news on exam revaluation,Examination,train,synthetic
+452,Where can I learn about exam revaluation?,Examination,train,synthetic
+453,got details on exam revaluation?,Examination,train,synthetic
+454,"As a new student, what should I know about exam revaluation before joining?",Examination,train,synthetic
+455,how do i check exa revaluation,Examination,train,synthetic
+456,exam pattern info pls,Examination,train,synthetic
+457,I would appreciate details regarding exam pattern.,Examination,train,synthetic
+458,need help with exam pattern asap,Examination,train,synthetic
+459,My parents asked me to find out about exam pattern. Can you help?,Examination,train,synthetic
+460,tell me about exa pattern,Examination,train,synthetic
+461,any news on midterm examination,Examination,train,synthetic
+462,I would appreciate details regarding midterm examination.,Examination,train,synthetic
+463,hey how does midterm examination work,Examination,train,synthetic
+464,"As a new student, what should I know about midterm examination before joining?",Examination,train,synthetic
+465,where do i find miderm examination,Examination,train,synthetic
+466,exam preparation info pls,Examination,train,synthetic
+467,Where can I learn about exam preparation?,Examination,train,synthetic
+468,hey how does exam preparation work,Examination,train,synthetic
+469,My parents asked me to find out about exam preparation. Can you help?,Examination,train,synthetic
+470,looking for eam preparation,Examination,train,synthetic
+471,supplementary exams?,Examination,validation,synthetic
+472,Could you explain supplementary exams to me?,Examination,validation,synthetic
+473,need help with supplementary exams asap,Examination,validation,synthetic
+474,Who can explain supplementary exams to someone planning to study here?,Examination,validation,synthetic
+475,looking for supplementay exams,Examination,validation,synthetic
+476,exam grading?,Examination,validation,synthetic
+477,I would appreciate details regarding exam grading.,Examination,validation,synthetic
+478,hey how does exam grading work,Examination,validation,synthetic
+479,Who can explain exam grading to someone planning to study here?,Examination,validation,synthetic
+480,tell me about exm grading,Examination,validation,synthetic
+481,examination dates info pls,Examination,validation,synthetic
+482,I would appreciate details regarding examination dates.,Examination,validation,synthetic
+483,got details on examination dates?,Examination,validation,synthetic
+484,My parents asked me to find out about examination dates. Can you help?,Examination,validation,synthetic
+485,how do i check examinaion dates,Examination,validation,synthetic
+486,what about final exams,Examination,test,synthetic
+487,Please share information on final exams.,Examination,test,synthetic
+488,got details on final exams?,Examination,test,synthetic
+489,Who can explain final exams to someone planning to study here?,Examination,test,synthetic
+490,looking for finl exams,Examination,test,synthetic
+491,any news on exam admit card,Examination,test,synthetic
+492,Could you explain exam admit card to me?,Examination,test,synthetic
+493,need help with exam admit card asap,Examination,test,synthetic
+494,Who can explain exam admit card to someone planning to study here?,Examination,test,synthetic
+495,where do i find eam admit card,Examination,test,synthetic
+496,exam backlog info pls,Examination,test,synthetic
+497,I would appreciate details regarding exam backlog.,Examination,test,synthetic
+498,hey how does exam backlog work,Examination,test,synthetic
+499,Who can explain exam backlog to someone planning to study here?,Examination,test,synthetic
+500,how do i check exm backlog,Examination,test,synthetic
+501,campus placements info pls,Placement,train,synthetic
+502,Where can I learn about campus placements?,Placement,train,synthetic
+503,need help with campus placements asap,Placement,train,synthetic
+504,Is there an official guide I can check for updates about campus placements?,Placement,train,synthetic
+505,looking for camus placements,Placement,train,synthetic
+506,what about job offers,Placement,train,synthetic
+507,Could you explain job offers to me?,Placement,train,synthetic
+508,can u tell me about job offers,Placement,train,synthetic
+509,"As a new student, what should I know about job offers before joining?",Placement,train,synthetic
+510,where do i find jb offers,Placement,train,synthetic
+511,placement statistics info pls,Placement,train,synthetic
+512,Where can I learn about placement statistics?,Placement,train,synthetic
+513,got details on placement statistics?,Placement,train,synthetic
+514,Who can explain placement statistics to someone planning to study here?,Placement,train,synthetic
+515,tell me about placemen statistics,Placement,train,synthetic
+516,placement cell?,Placement,train,synthetic
+517,I would appreciate details regarding placement cell.,Placement,train,synthetic
+518,can u tell me about placement cell,Placement,train,synthetic
+519,Who can explain placement cell to someone planning to study here?,Placement,train,synthetic
+520,looking for placment cell,Placement,train,synthetic
+521,what about recruiters,Placement,train,synthetic
+522,Please share information on recruiters.,Placement,train,synthetic
+523,need help with recruiters asap,Placement,train,synthetic
+524,Who can explain recruiters to someone planning to study here?,Placement,train,synthetic
+525,looking for recruiter,Placement,train,synthetic
+526,what about internships,Placement,train,synthetic
+527,Please share information on internships.,Placement,train,synthetic
+528,need help with internships asap,Placement,train,synthetic
+529,Is there an official guide I can check for updates about internships?,Placement,train,synthetic
+530,how do i check interships,Placement,train,synthetic
+531,placement training?,Placement,train,synthetic
+532,Where can I learn about placement training?,Placement,train,synthetic
+533,need help with placement training asap,Placement,train,synthetic
+534,"As a new student, what should I know about placement training before joining?",Placement,train,synthetic
+535,how do i check plaement training,Placement,train,synthetic
+536,any news on placement eligibility,Placement,train,synthetic
+537,Please share information on placement eligibility.,Placement,train,synthetic
+538,need help with placement eligibility asap,Placement,train,synthetic
+539,Is there an official guide I can check for updates about placement eligibility?,Placement,train,synthetic
+540,how do i check plcement eligibility,Placement,train,synthetic
+541,what about placement report,Placement,train,synthetic
+542,Where can I learn about placement report?,Placement,train,synthetic
+543,need help with placement report asap,Placement,train,synthetic
+544,My parents asked me to find out about placement report. Can you help?,Placement,train,synthetic
+545,tell me about placeent report,Placement,train,synthetic
+546,any news on placement interviews,Placement,train,synthetic
+547,I would appreciate details regarding placement interviews.,Placement,train,synthetic
+548,hey how does placement interviews work,Placement,train,synthetic
+549,"As a new student, what should I know about placement interviews before joining?",Placement,train,synthetic
+550,how do i check placeent interviews,Placement,train,synthetic
+551,placement packages info pls,Placement,train,synthetic
+552,Could you explain placement packages to me?,Placement,train,synthetic
+553,hey how does placement packages work,Placement,train,synthetic
+554,Is there an official guide I can check for updates about placement packages?,Placement,train,synthetic
+555,where do i find placemen packages,Placement,train,synthetic
+556,job fair info pls,Placement,train,synthetic
+557,I would appreciate details regarding job fair.,Placement,train,synthetic
+558,can u tell me about job fair,Placement,train,synthetic
+559,"As a new student, what should I know about job fair before joining?",Placement,train,synthetic
+560,where do i find jo fair,Placement,train,synthetic
+561,placement registration?,Placement,train,synthetic
+562,Could you explain placement registration to me?,Placement,train,synthetic
+563,got details on placement registration?,Placement,train,synthetic
+564,Who can explain placement registration to someone planning to study here?,Placement,train,synthetic
+565,tell me about plcement registration,Placement,train,synthetic
+566,any news on placement companies,Placement,train,synthetic
+567,Where can I learn about placement companies?,Placement,train,synthetic
+568,need help with placement companies asap,Placement,train,synthetic
+569,"As a new student, what should I know about placement companies before joining?",Placement,train,synthetic
+570,tell me about placment companies,Placement,train,synthetic
+571,internship duration info pls,Placement,validation,synthetic
+572,Where can I learn about internship duration?,Placement,validation,synthetic
+573,got details on internship duration?,Placement,validation,synthetic
+574,Who can explain internship duration to someone planning to study here?,Placement,validation,synthetic
+575,looking for internshp duration,Placement,validation,synthetic
+576,placement season info pls,Placement,validation,synthetic
+577,I would appreciate details regarding placement season.,Placement,validation,synthetic
+578,hey how does placement season work,Placement,validation,synthetic
+579,"As a new student, what should I know about placement season before joining?",Placement,validation,synthetic
+580,how do i check placment season,Placement,validation,synthetic
+581,what about job opportunities,Placement,validation,synthetic
+582,Could you explain job opportunities to me?,Placement,validation,synthetic
+583,can u tell me about job opportunities,Placement,validation,synthetic
+584,My parents asked me to find out about job opportunities. Can you help?,Placement,validation,synthetic
+585,tell me about jb opportunities,Placement,validation,synthetic
+586,any news on placement consent,Placement,test,synthetic
+587,Could you explain placement consent to me?,Placement,test,synthetic
+588,got details on placement consent?,Placement,test,synthetic
+589,Who can explain placement consent to someone planning to study here?,Placement,test,synthetic
+590,looking for placemen consent,Placement,test,synthetic
+591,placement drives?,Placement,test,synthetic
+592,Where can I learn about placement drives?,Placement,test,synthetic
+593,need help with placement drives asap,Placement,test,synthetic
+594,Is there an official guide I can check for updates about placement drives?,Placement,test,synthetic
+595,tell me about placemen drives,Placement,test,synthetic
+596,any news on internship support,Placement,test,synthetic
+597,I would appreciate details regarding internship support.,Placement,test,synthetic
+598,can u tell me about internship support,Placement,test,synthetic
+599,Who can explain internship support to someone planning to study here?,Placement,test,synthetic
+600,how do i check inernship support,Placement,test,synthetic
+601,any news on campus wifi,Campus Facilities,train,synthetic
+602,I would appreciate details regarding campus wifi.,Campus Facilities,train,synthetic
+603,can u tell me about campus wifi,Campus Facilities,train,synthetic
+604,"As a new student, what should I know about campus wifi before joining?",Campus Facilities,train,synthetic
+605,how do i check cmpus wifi,Campus Facilities,train,synthetic
+606,what about library hours,Campus Facilities,train,synthetic
+607,I would appreciate details regarding library hours.,Campus Facilities,train,synthetic
+608,got details on library hours?,Campus Facilities,train,synthetic
+609,"As a new student, what should I know about library hours before joining?",Campus Facilities,train,synthetic
+610,looking for librry hours,Campus Facilities,train,synthetic
+611,hostel rooms info pls,Campus Facilities,train,synthetic
+612,I would appreciate details regarding hostel rooms.,Campus Facilities,train,synthetic
+613,got details on hostel rooms?,Campus Facilities,train,synthetic
+614,Who can explain hostel rooms to someone planning to study here?,Campus Facilities,train,synthetic
+615,tell me about hstel rooms,Campus Facilities,train,synthetic
+616,campus gym info pls,Campus Facilities,train,synthetic
+617,I would appreciate details regarding campus gym.,Campus Facilities,train,synthetic
+618,need help with campus gym asap,Campus Facilities,train,synthetic
+619,"As a new student, what should I know about campus gym before joining?",Campus Facilities,train,synthetic
+620,how do i check cmpus gym,Campus Facilities,train,synthetic
+621,sports facilities?,Campus Facilities,train,synthetic
+622,I would appreciate details regarding sports facilities.,Campus Facilities,train,synthetic
+623,hey how does sports facilities work,Campus Facilities,train,synthetic
+624,My parents asked me to find out about sports facilities. Can you help?,Campus Facilities,train,synthetic
+625,where do i find spors facilities,Campus Facilities,train,synthetic
+626,what about campus canteen,Campus Facilities,train,synthetic
+627,Where can I learn about campus canteen?,Campus Facilities,train,synthetic
+628,got details on campus canteen?,Campus Facilities,train,synthetic
+629,Who can explain campus canteen to someone planning to study here?,Campus Facilities,train,synthetic
+630,where do i find cmpus canteen,Campus Facilities,train,synthetic
+631,what about library membership,Campus Facilities,train,synthetic
+632,Please share information on library membership.,Campus Facilities,train,synthetic
+633,need help with library membership asap,Campus Facilities,train,synthetic
+634,Is there an official guide I can check for updates about library membership?,Campus Facilities,train,synthetic
+635,tell me about librar membership,Campus Facilities,train,synthetic
+636,any news on hostel availability,Campus Facilities,train,synthetic
+637,I would appreciate details regarding hostel availability.,Campus Facilities,train,synthetic
+638,got details on hostel availability?,Campus Facilities,train,synthetic
+639,Who can explain hostel availability to someone planning to study here?,Campus Facilities,train,synthetic
+640,where do i find hosel availability,Campus Facilities,train,synthetic
+641,campus transport?,Campus Facilities,train,synthetic
+642,Please share information on campus transport.,Campus Facilities,train,synthetic
+643,hey how does campus transport work,Campus Facilities,train,synthetic
+644,Is there an official guide I can check for updates about campus transport?,Campus Facilities,train,synthetic
+645,looking for camus transport,Campus Facilities,train,synthetic
+646,lab facilities?,Campus Facilities,train,synthetic
+647,Please share information on lab facilities.,Campus Facilities,train,synthetic
+648,hey how does lab facilities work,Campus Facilities,train,synthetic
+649,Who can explain lab facilities to someone planning to study here?,Campus Facilities,train,synthetic
+650,tell me about la facilities,Campus Facilities,train,synthetic
+651,any news on campus parking,Campus Facilities,train,synthetic
+652,I would appreciate details regarding campus parking.,Campus Facilities,train,synthetic
+653,got details on campus parking?,Campus Facilities,train,synthetic
+654,Who can explain campus parking to someone planning to study here?,Campus Facilities,train,synthetic
+655,how do i check cmpus parking,Campus Facilities,train,synthetic
+656,what about hostel food,Campus Facilities,train,synthetic
+657,Where can I learn about hostel food?,Campus Facilities,train,synthetic
+658,need help with hostel food asap,Campus Facilities,train,synthetic
+659,Who can explain hostel food to someone planning to study here?,Campus Facilities,train,synthetic
+660,tell me about hostl food,Campus Facilities,train,synthetic
+661,campus clinic?,Campus Facilities,train,synthetic
+662,Where can I learn about campus clinic?,Campus Facilities,train,synthetic
+663,can u tell me about campus clinic,Campus Facilities,train,synthetic
+664,Is there an official guide I can check for updates about campus clinic?,Campus Facilities,train,synthetic
+665,tell me about campu clinic,Campus Facilities,train,synthetic
+666,library books info pls,Campus Facilities,train,synthetic
+667,Could you explain library books to me?,Campus Facilities,train,synthetic
+668,can u tell me about library books,Campus Facilities,train,synthetic
+669,"As a new student, what should I know about library books before joining?",Campus Facilities,train,synthetic
+670,tell me about librry books,Campus Facilities,train,synthetic
+671,any news on campus accessibility,Campus Facilities,validation,synthetic
+672,Please share information on campus accessibility.,Campus Facilities,validation,synthetic
+673,need help with campus accessibility asap,Campus Facilities,validation,synthetic
+674,Is there an official guide I can check for updates about campus accessibility?,Campus Facilities,validation,synthetic
+675,where do i find camps accessibility,Campus Facilities,validation,synthetic
+676,campus facilities info pls,Campus Facilities,validation,synthetic
+677,Where can I learn about campus facilities?,Campus Facilities,validation,synthetic
+678,got details on campus facilities?,Campus Facilities,validation,synthetic
+679,My parents asked me to find out about campus facilities. Can you help?,Campus Facilities,validation,synthetic
+680,how do i check camps facilities,Campus Facilities,validation,synthetic
+681,any news on hostel security,Campus Facilities,validation,synthetic
+682,Could you explain hostel security to me?,Campus Facilities,validation,synthetic
+683,need help with hostel security asap,Campus Facilities,validation,synthetic
+684,Who can explain hostel security to someone planning to study here?,Campus Facilities,validation,synthetic
+685,looking for hosel security,Campus Facilities,validation,synthetic
+686,campus lockers?,Campus Facilities,test,synthetic
+687,I would appreciate details regarding campus lockers.,Campus Facilities,test,synthetic
+688,need help with campus lockers asap,Campus Facilities,test,synthetic
+689,Who can explain campus lockers to someone planning to study here?,Campus Facilities,test,synthetic
+690,where do i find capus lockers,Campus Facilities,test,synthetic
+691,library computers info pls,Campus Facilities,test,synthetic
+692,I would appreciate details regarding library computers.,Campus Facilities,test,synthetic
+693,need help with library computers asap,Campus Facilities,test,synthetic
+694,Who can explain library computers to someone planning to study here?,Campus Facilities,test,synthetic
+695,looking for librry computers,Campus Facilities,test,synthetic
+696,any news on recreation facilities,Campus Facilities,test,synthetic
+697,Where can I learn about recreation facilities?,Campus Facilities,test,synthetic
+698,got details on recreation facilities?,Campus Facilities,test,synthetic
+699,My parents asked me to find out about recreation facilities. Can you help?,Campus Facilities,test,synthetic
+700,tell me about recreaton facilities,Campus Facilities,test,synthetic
+701,what about faculty list,Faculty,train,synthetic
+702,Please share information on faculty list.,Faculty,train,synthetic
+703,got details on faculty list?,Faculty,train,synthetic
+704,Who can explain faculty list to someone planning to study here?,Faculty,train,synthetic
+705,how do i check facult list,Faculty,train,synthetic
+706,professor qualifications info pls,Faculty,train,synthetic
+707,Could you explain professor qualifications to me?,Faculty,train,synthetic
+708,can u tell me about professor qualifications,Faculty,train,synthetic
+709,Is there an official guide I can check for updates about professor qualifications?,Faculty,train,synthetic
+710,where do i find prfessor qualifications,Faculty,train,synthetic
+711,faculty profiles?,Faculty,train,synthetic
+712,Please share information on faculty profiles.,Faculty,train,synthetic
+713,hey how does faculty profiles work,Faculty,train,synthetic
+714,My parents asked me to find out about faculty profiles. Can you help?,Faculty,train,synthetic
+715,how do i check facuty profiles,Faculty,train,synthetic
+716,teaching staff?,Faculty,train,synthetic
+717,Please share information on teaching staff.,Faculty,train,synthetic
+718,need help with teaching staff asap,Faculty,train,synthetic
+719,Is there an official guide I can check for updates about teaching staff?,Faculty,train,synthetic
+720,where do i find teachng staff,Faculty,train,synthetic
+721,faculty mentors?,Faculty,train,synthetic
+722,I would appreciate details regarding faculty mentors.,Faculty,train,synthetic
+723,got details on faculty mentors?,Faculty,train,synthetic
+724,Is there an official guide I can check for updates about faculty mentors?,Faculty,train,synthetic
+725,where do i find facult mentors,Faculty,train,synthetic
+726,professor office hours?,Faculty,train,synthetic
+727,Could you explain professor office hours to me?,Faculty,train,synthetic
+728,can u tell me about professor office hours,Faculty,train,synthetic
+729,Is there an official guide I can check for updates about professor office hours?,Faculty,train,synthetic
+730,tell me about profssor office hours,Faculty,train,synthetic
+731,faculty research info pls,Faculty,train,synthetic
+732,Could you explain faculty research to me?,Faculty,train,synthetic
+733,hey how does faculty research work,Faculty,train,synthetic
+734,Who can explain faculty research to someone planning to study here?,Faculty,train,synthetic
+735,looking for faulty research,Faculty,train,synthetic
+736,visiting professors?,Faculty,train,synthetic
+737,Could you explain visiting professors to me?,Faculty,train,synthetic
+738,need help with visiting professors asap,Faculty,train,synthetic
+739,"As a new student, what should I know about visiting professors before joining?",Faculty,train,synthetic
+740,looking for visting professors,Faculty,train,synthetic
+741,what about faculty directory,Faculty,train,synthetic
+742,Please share information on faculty directory.,Faculty,train,synthetic
+743,can u tell me about faculty directory,Faculty,train,synthetic
+744,My parents asked me to find out about faculty directory. Can you help?,Faculty,train,synthetic
+745,where do i find faculy directory,Faculty,train,synthetic
+746,any news on faculty experience,Faculty,train,synthetic
+747,Where can I learn about faculty experience?,Faculty,train,synthetic
+748,can u tell me about faculty experience,Faculty,train,synthetic
+749,"As a new student, what should I know about faculty experience before joining?",Faculty,train,synthetic
+750,where do i find faculy experience,Faculty,train,synthetic
+751,any news on faculty departments,Faculty,train,synthetic
+752,Please share information on faculty departments.,Faculty,train,synthetic
+753,can u tell me about faculty departments,Faculty,train,synthetic
+754,My parents asked me to find out about faculty departments. Can you help?,Faculty,train,synthetic
+755,looking for facuty departments,Faculty,train,synthetic
+756,assistant professors info pls,Faculty,train,synthetic
+757,I would appreciate details regarding assistant professors.,Faculty,train,synthetic
+758,hey how does assistant professors work,Faculty,train,synthetic
+759,Who can explain assistant professors to someone planning to study here?,Faculty,train,synthetic
+760,how do i check assisant professors,Faculty,train,synthetic
+761,faculty publications?,Faculty,train,synthetic
+762,Please share information on faculty publications.,Faculty,train,synthetic
+763,need help with faculty publications asap,Faculty,train,synthetic
+764,Is there an official guide I can check for updates about faculty publications?,Faculty,train,synthetic
+765,where do i find facult publications,Faculty,train,synthetic
+766,what about faculty advisors,Faculty,train,synthetic
+767,Please share information on faculty advisors.,Faculty,train,synthetic
+768,need help with faculty advisors asap,Faculty,train,synthetic
+769,My parents asked me to find out about faculty advisors. Can you help?,Faculty,train,synthetic
+770,where do i find facuty advisors,Faculty,train,synthetic
+771,staff qualifications?,Faculty,validation,synthetic
+772,Where can I learn about staff qualifications?,Faculty,validation,synthetic
+773,got details on staff qualifications?,Faculty,validation,synthetic
+774,Is there an official guide I can check for updates about staff qualifications?,Faculty,validation,synthetic
+775,looking for staf qualifications,Faculty,validation,synthetic
+776,faculty vacancies?,Faculty,validation,synthetic
+777,Please share information on faculty vacancies.,Faculty,validation,synthetic
+778,need help with faculty vacancies asap,Faculty,validation,synthetic
+779,"As a new student, what should I know about faculty vacancies before joining?",Faculty,validation,synthetic
+780,tell me about faculy vacancies,Faculty,validation,synthetic
+781,professor appointments info pls,Faculty,validation,synthetic
+782,I would appreciate details regarding professor appointments.,Faculty,validation,synthetic
+783,can u tell me about professor appointments,Faculty,validation,synthetic
+784,Is there an official guide I can check for updates about professor appointments?,Faculty,validation,synthetic
+785,how do i check profssor appointments,Faculty,validation,synthetic
+786,what about science faculty,Faculty,test,synthetic
+787,Where can I learn about science faculty?,Faculty,test,synthetic
+788,hey how does science faculty work,Faculty,test,synthetic
+789,"As a new student, what should I know about science faculty before joining?",Faculty,test,synthetic
+790,where do i find scince faculty,Faculty,test,synthetic
+791,professor availability?,Faculty,test,synthetic
+792,I would appreciate details regarding professor availability.,Faculty,test,synthetic
+793,can u tell me about professor availability,Faculty,test,synthetic
+794,"As a new student, what should I know about professor availability before joining?",Faculty,test,synthetic
+795,looking for profesor availability,Faculty,test,synthetic
+796,faculty expertise info pls,Faculty,test,synthetic
+797,Where can I learn about faculty expertise?,Faculty,test,synthetic
+798,can u tell me about faculty expertise,Faculty,test,synthetic
+799,My parents asked me to find out about faculty expertise. Can you help?,Faculty,test,synthetic
+800,looking for faculy expertise,Faculty,test,synthetic
+801,what about campus events,Events,train,synthetic
+802,Where can I learn about campus events?,Events,train,synthetic
+803,need help with campus events asap,Events,train,synthetic
+804,Who can explain campus events to someone planning to study here?,Events,train,synthetic
+805,looking for camus events,Events,train,synthetic
+806,annual fest?,Events,train,synthetic
+807,Please share information on annual fest.,Events,train,synthetic
+808,hey how does annual fest work,Events,train,synthetic
+809,My parents asked me to find out about annual fest. Can you help?,Events,train,synthetic
+810,where do i find anual fest,Events,train,synthetic
+811,what about event registration,Events,train,synthetic
+812,Could you explain event registration to me?,Events,train,synthetic
+813,got details on event registration?,Events,train,synthetic
+814,"As a new student, what should I know about event registration before joining?",Events,train,synthetic
+815,tell me about evet registration,Events,train,synthetic
+816,cultural festival info pls,Events,train,synthetic
+817,I would appreciate details regarding cultural festival.,Events,train,synthetic
+818,need help with cultural festival asap,Events,train,synthetic
+819,Who can explain cultural festival to someone planning to study here?,Events,train,synthetic
+820,looking for cultura festival,Events,train,synthetic
+821,event calendar?,Events,train,synthetic
+822,Where can I learn about event calendar?,Events,train,synthetic
+823,got details on event calendar?,Events,train,synthetic
+824,"As a new student, what should I know about event calendar before joining?",Events,train,synthetic
+825,how do i check evet calendar,Events,train,synthetic
+826,sports day?,Events,train,synthetic
+827,Please share information on sports day.,Events,train,synthetic
+828,need help with sports day asap,Events,train,synthetic
+829,Who can explain sports day to someone planning to study here?,Events,train,synthetic
+830,how do i check sorts day,Events,train,synthetic
+831,event venues?,Events,train,synthetic
+832,Could you explain event venues to me?,Events,train,synthetic
+833,need help with event venues asap,Events,train,synthetic
+834,Who can explain event venues to someone planning to study here?,Events,train,synthetic
+835,tell me about eent venues,Events,train,synthetic
+836,any news on tech fest,Events,train,synthetic
+837,Where can I learn about tech fest?,Events,train,synthetic
+838,got details on tech fest?,Events,train,synthetic
+839,Who can explain tech fest to someone planning to study here?,Events,train,synthetic
+840,where do i find teh fest,Events,train,synthetic
+841,any news on upcoming workshops,Events,train,synthetic
+842,Please share information on upcoming workshops.,Events,train,synthetic
+843,hey how does upcoming workshops work,Events,train,synthetic
+844,Who can explain upcoming workshops to someone planning to study here?,Events,train,synthetic
+845,where do i find upcomng workshops,Events,train,synthetic
+846,what about event tickets,Events,train,synthetic
+847,Could you explain event tickets to me?,Events,train,synthetic
+848,need help with event tickets asap,Events,train,synthetic
+849,My parents asked me to find out about event tickets. Can you help?,Events,train,synthetic
+850,where do i find even tickets,Events,train,synthetic
+851,any news on freshers party,Events,train,synthetic
+852,I would appreciate details regarding freshers party.,Events,train,synthetic
+853,hey how does freshers party work,Events,train,synthetic
+854,Is there an official guide I can check for updates about freshers party?,Events,train,synthetic
+855,looking for freshrs party,Events,train,synthetic
+856,club events?,Events,train,synthetic
+857,Please share information on club events.,Events,train,synthetic
+858,need help with club events asap,Events,train,synthetic
+859,My parents asked me to find out about club events. Can you help?,Events,train,synthetic
+860,where do i find cub events,Events,train,synthetic
+861,fest dates?,Events,train,synthetic
+862,Where can I learn about fest dates?,Events,train,synthetic
+863,hey how does fest dates work,Events,train,synthetic
+864,"As a new student, what should I know about fest dates before joining?",Events,train,synthetic
+865,how do i check fet dates,Events,train,synthetic
+866,any news on event volunteers,Events,train,synthetic
+867,Where can I learn about event volunteers?,Events,train,synthetic
+868,hey how does event volunteers work,Events,train,synthetic
+869,My parents asked me to find out about event volunteers. Can you help?,Events,train,synthetic
+870,how do i check evnt volunteers,Events,train,synthetic
+871,what about college festival,Events,validation,synthetic
+872,Where can I learn about college festival?,Events,validation,synthetic
+873,hey how does college festival work,Events,validation,synthetic
+874,Is there an official guide I can check for updates about college festival?,Events,validation,synthetic
+875,how do i check colege festival,Events,validation,synthetic
+876,what about workshop registration,Events,validation,synthetic
+877,Where can I learn about workshop registration?,Events,validation,synthetic
+878,hey how does workshop registration work,Events,validation,synthetic
+879,"As a new student, what should I know about workshop registration before joining?",Events,validation,synthetic
+880,tell me about wokshop registration,Events,validation,synthetic
+881,what about event schedule,Events,validation,synthetic
+882,Where can I learn about event schedule?,Events,validation,synthetic
+883,need help with event schedule asap,Events,validation,synthetic
+884,"As a new student, what should I know about event schedule before joining?",Events,validation,synthetic
+885,looking for evnt schedule,Events,validation,synthetic
+886,student events?,Events,test,synthetic
+887,Where can I learn about student events?,Events,test,synthetic
+888,got details on student events?,Events,test,synthetic
+889,"As a new student, what should I know about student events before joining?",Events,test,synthetic
+890,tell me about studen events,Events,test,synthetic
+891,music fest info pls,Events,test,synthetic
+892,Please share information on music fest.,Events,test,synthetic
+893,need help with music fest asap,Events,test,synthetic
+894,"As a new student, what should I know about music fest before joining?",Events,test,synthetic
+895,how do i check musi fest,Events,test,synthetic
+896,festival passes?,Events,test,synthetic
+897,I would appreciate details regarding festival passes.,Events,test,synthetic
+898,got details on festival passes?,Events,test,synthetic
+899,"As a new student, what should I know about festival passes before joining?",Events,test,synthetic
+900,where do i find fstival passes,Events,test,synthetic
+901,attendance policy info pls,College Policies,train,synthetic
+902,Please share information on attendance policy.,College Policies,train,synthetic
+903,hey how does attendance policy work,College Policies,train,synthetic
+904,Who can explain attendance policy to someone planning to study here?,College Policies,train,synthetic
+905,tell me about attendane policy,College Policies,train,synthetic
+906,dress code?,College Policies,train,synthetic
+907,I would appreciate details regarding dress code.,College Policies,train,synthetic
+908,can u tell me about dress code,College Policies,train,synthetic
+909,"As a new student, what should I know about dress code before joining?",College Policies,train,synthetic
+910,looking for drss code,College Policies,train,synthetic
+911,what about college rules,College Policies,train,synthetic
+912,Please share information on college rules.,College Policies,train,synthetic
+913,need help with college rules asap,College Policies,train,synthetic
+914,Who can explain college rules to someone planning to study here?,College Policies,train,synthetic
+915,where do i find collee rules,College Policies,train,synthetic
+916,leave policy?,College Policies,train,synthetic
+917,Could you explain leave policy to me?,College Policies,train,synthetic
+918,can u tell me about leave policy,College Policies,train,synthetic
+919,Who can explain leave policy to someone planning to study here?,College Policies,train,synthetic
+920,how do i check leav policy,College Policies,train,synthetic
+921,anti ragging rules info pls,College Policies,train,synthetic
+922,I would appreciate details regarding anti ragging rules.,College Policies,train,synthetic
+923,got details on anti ragging rules?,College Policies,train,synthetic
+924,Who can explain anti ragging rules to someone planning to study here?,College Policies,train,synthetic
+925,tell me about ani ragging rules,College Policies,train,synthetic
+926,what about disciplinary policy,College Policies,train,synthetic
+927,Please share information on disciplinary policy.,College Policies,train,synthetic
+928,need help with disciplinary policy asap,College Policies,train,synthetic
+929,Is there an official guide I can check for updates about disciplinary policy?,College Policies,train,synthetic
+930,how do i check discipinary policy,College Policies,train,synthetic
+931,privacy policy info pls,College Policies,train,synthetic
+932,Could you explain privacy policy to me?,College Policies,train,synthetic
+933,hey how does privacy policy work,College Policies,train,synthetic
+934,"As a new student, what should I know about privacy policy before joining?",College Policies,train,synthetic
+935,where do i find pivacy policy,College Policies,train,synthetic
+936,hostel rules?,College Policies,train,synthetic
+937,I would appreciate details regarding hostel rules.,College Policies,train,synthetic
+938,can u tell me about hostel rules,College Policies,train,synthetic
+939,"As a new student, what should I know about hostel rules before joining?",College Policies,train,synthetic
+940,looking for hoste rules,College Policies,train,synthetic
+941,refund policy?,College Policies,train,synthetic
+942,Please share information on refund policy.,College Policies,train,synthetic
+943,need help with refund policy asap,College Policies,train,synthetic
+944,Who can explain refund policy to someone planning to study here?,College Policies,train,synthetic
+945,looking for rfund policy,College Policies,train,synthetic
+946,what about campus regulations,College Policies,train,synthetic
+947,I would appreciate details regarding campus regulations.,College Policies,train,synthetic
+948,hey how does campus regulations work,College Policies,train,synthetic
+949,My parents asked me to find out about campus regulations. Can you help?,College Policies,train,synthetic
+950,where do i find capus regulations,College Policies,train,synthetic
+951,any news on academic integrity policy,College Policies,train,synthetic
+952,Could you explain academic integrity policy to me?,College Policies,train,synthetic
+953,need help with academic integrity policy asap,College Policies,train,synthetic
+954,Is there an official guide I can check for updates about academic integrity policy?,College Policies,train,synthetic
+955,looking for aademic integrity policy,College Policies,train,synthetic
+956,any news on visitor rules,College Policies,train,synthetic
+957,Please share information on visitor rules.,College Policies,train,synthetic
+958,hey how does visitor rules work,College Policies,train,synthetic
+959,Is there an official guide I can check for updates about visitor rules?,College Policies,train,synthetic
+960,how do i check vsitor rules,College Policies,train,synthetic
+961,what about student conduct policy,College Policies,train,synthetic
+962,I would appreciate details regarding student conduct policy.,College Policies,train,synthetic
+963,need help with student conduct policy asap,College Policies,train,synthetic
+964,Is there an official guide I can check for updates about student conduct policy?,College Policies,train,synthetic
+965,how do i check sudent conduct policy,College Policies,train,synthetic
+966,any news on college policies,College Policies,train,synthetic
+967,Please share information on college policies.,College Policies,train,synthetic
+968,hey how does college policies work,College Policies,train,synthetic
+969,My parents asked me to find out about college policies. Can you help?,College Policies,train,synthetic
+970,tell me about colleg policies,College Policies,train,synthetic
+971,library rules?,College Policies,validation,synthetic
+972,Where can I learn about library rules?,College Policies,validation,synthetic
+973,got details on library rules?,College Policies,validation,synthetic
+974,Who can explain library rules to someone planning to study here?,College Policies,validation,synthetic
+975,looking for librry rules,College Policies,validation,synthetic
+976,any news on safety regulations,College Policies,validation,synthetic
+977,I would appreciate details regarding safety regulations.,College Policies,validation,synthetic
+978,need help with safety regulations asap,College Policies,validation,synthetic
+979,Is there an official guide I can check for updates about safety regulations?,College Policies,validation,synthetic
+980,tell me about safet regulations,College Policies,validation,synthetic
+981,appeal policy?,College Policies,validation,synthetic
+982,Where can I learn about appeal policy?,College Policies,validation,synthetic
+983,can u tell me about appeal policy,College Policies,validation,synthetic
+984,"As a new student, what should I know about appeal policy before joining?",College Policies,validation,synthetic
+985,looking for apeal policy,College Policies,validation,synthetic
+986,late arrival rules info pls,College Policies,test,synthetic
+987,Please share information on late arrival rules.,College Policies,test,synthetic
+988,got details on late arrival rules?,College Policies,test,synthetic
+989,Who can explain late arrival rules to someone planning to study here?,College Policies,test,synthetic
+990,looking for lae arrival rules,College Policies,test,synthetic
+991,any news on grievance policy,College Policies,test,synthetic
+992,Could you explain grievance policy to me?,College Policies,test,synthetic
+993,need help with grievance policy asap,College Policies,test,synthetic
+994,Who can explain grievance policy to someone planning to study here?,College Policies,test,synthetic
+995,looking for grevance policy,College Policies,test,synthetic
+996,disciplinary rules info pls,College Policies,test,synthetic
+997,I would appreciate details regarding disciplinary rules.,College Policies,test,synthetic
+998,hey how does disciplinary rules work,College Policies,test,synthetic
+999,My parents asked me to find out about disciplinary rules. Can you help?,College Policies,test,synthetic
+1000,tell me about disciplnary rules,College Policies,test,synthetic
+1001,college contact?,Contact Information,train,synthetic
+1002,Where can I learn about college contact?,Contact Information,train,synthetic
+1003,need help with college contact asap,Contact Information,train,synthetic
+1004,My parents asked me to find out about college contact. Can you help?,Contact Information,train,synthetic
+1005,looking for colege contact,Contact Information,train,synthetic
+1006,what about office phone number,Contact Information,train,synthetic
+1007,I would appreciate details regarding office phone number.,Contact Information,train,synthetic
+1008,hey how does office phone number work,Contact Information,train,synthetic
+1009,"As a new student, what should I know about office phone number before joining?",Contact Information,train,synthetic
+1010,where do i find offie phone number,Contact Information,train,synthetic
+1011,any news on college email,Contact Information,train,synthetic
+1012,Where can I learn about college email?,Contact Information,train,synthetic
+1013,got details on college email?,Contact Information,train,synthetic
+1014,My parents asked me to find out about college email. Can you help?,Contact Information,train,synthetic
+1015,looking for collee email,Contact Information,train,synthetic
+1016,college address?,Contact Information,train,synthetic
+1017,Please share information on college address.,Contact Information,train,synthetic
+1018,hey how does college address work,Contact Information,train,synthetic
+1019,Who can explain college address to someone planning to study here?,Contact Information,train,synthetic
+1020,where do i find cllege address,Contact Information,train,synthetic
+1021,contact details?,Contact Information,train,synthetic
+1022,I would appreciate details regarding contact details.,Contact Information,train,synthetic
+1023,got details on contact details?,Contact Information,train,synthetic
+1024,Who can explain contact details to someone planning to study here?,Contact Information,train,synthetic
+1025,where do i find contac details,Contact Information,train,synthetic
+1026,what about admission office email,Contact Information,train,synthetic
+1027,Could you explain admission office email to me?,Contact Information,train,synthetic
+1028,got details on admission office email?,Contact Information,train,synthetic
+1029,"As a new student, what should I know about admission office email before joining?",Contact Information,train,synthetic
+1030,how do i check admisson office email,Contact Information,train,synthetic
+1031,helpline number info pls,Contact Information,train,synthetic
+1032,I would appreciate details regarding helpline number.,Contact Information,train,synthetic
+1033,hey how does helpline number work,Contact Information,train,synthetic
+1034,Who can explain helpline number to someone planning to study here?,Contact Information,train,synthetic
+1035,tell me about helplin number,Contact Information,train,synthetic
+1036,any news on department contact,Contact Information,train,synthetic
+1037,Please share information on department contact.,Contact Information,train,synthetic
+1038,got details on department contact?,Contact Information,train,synthetic
+1039,"As a new student, what should I know about department contact before joining?",Contact Information,train,synthetic
+1040,looking for departmnt contact,Contact Information,train,synthetic
+1041,what about reception phone,Contact Information,train,synthetic
+1042,Where can I learn about reception phone?,Contact Information,train,synthetic
+1043,need help with reception phone asap,Contact Information,train,synthetic
+1044,My parents asked me to find out about reception phone. Can you help?,Contact Information,train,synthetic
+1045,tell me about reeption phone,Contact Information,train,synthetic
+1046,any news on registrar email,Contact Information,train,synthetic
+1047,I would appreciate details regarding registrar email.,Contact Information,train,synthetic
+1048,need help with registrar email asap,Contact Information,train,synthetic
+1049,My parents asked me to find out about registrar email. Can you help?,Contact Information,train,synthetic
+1050,tell me about regitrar email,Contact Information,train,synthetic
+1051,any news on office address,Contact Information,train,synthetic
+1052,I would appreciate details regarding office address.,Contact Information,train,synthetic
+1053,can u tell me about office address,Contact Information,train,synthetic
+1054,My parents asked me to find out about office address. Can you help?,Contact Information,train,synthetic
+1055,how do i check offic address,Contact Information,train,synthetic
+1056,contact number?,Contact Information,train,synthetic
+1057,Where can I learn about contact number?,Contact Information,train,synthetic
+1058,got details on contact number?,Contact Information,train,synthetic
+1059,Who can explain contact number to someone planning to study here?,Contact Information,train,synthetic
+1060,where do i find contat number,Contact Information,train,synthetic
+1061,what about support email,Contact Information,train,synthetic
+1062,I would appreciate details regarding support email.,Contact Information,train,synthetic
+1063,can u tell me about support email,Contact Information,train,synthetic
+1064,Who can explain support email to someone planning to study here?,Contact Information,train,synthetic
+1065,where do i find spport email,Contact Information,train,synthetic
+1066,college phone info pls,Contact Information,train,synthetic
+1067,I would appreciate details regarding college phone.,Contact Information,train,synthetic
+1068,need help with college phone asap,Contact Information,train,synthetic
+1069,"As a new student, what should I know about college phone before joining?",Contact Information,train,synthetic
+1070,tell me about colege phone,Contact Information,train,synthetic
+1071,what about contact directory,Contact Information,validation,synthetic
+1072,Please share information on contact directory.,Contact Information,validation,synthetic
+1073,got details on contact directory?,Contact Information,validation,synthetic
+1074,"As a new student, what should I know about contact directory before joining?",Contact Information,validation,synthetic
+1075,looking for cntact directory,Contact Information,validation,synthetic
+1076,what about office email,Contact Information,validation,synthetic
+1077,Could you explain office email to me?,Contact Information,validation,synthetic
+1078,hey how does office email work,Contact Information,validation,synthetic
+1079,Who can explain office email to someone planning to study here?,Contact Information,validation,synthetic
+1080,tell me about offie email,Contact Information,validation,synthetic
+1081,helpdesk number info pls,Contact Information,validation,synthetic
+1082,Where can I learn about helpdesk number?,Contact Information,validation,synthetic
+1083,need help with helpdesk number asap,Contact Information,validation,synthetic
+1084,Who can explain helpdesk number to someone planning to study here?,Contact Information,validation,synthetic
+1085,how do i check helpdsk number,Contact Information,validation,synthetic
+1086,faculty contact?,Contact Information,test,synthetic
+1087,Please share information on faculty contact.,Contact Information,test,synthetic
+1088,hey how does faculty contact work,Contact Information,test,synthetic
+1089,Is there an official guide I can check for updates about faculty contact?,Contact Information,test,synthetic
+1090,tell me about facult contact,Contact Information,test,synthetic
+1091,any news on enquiry email,Contact Information,test,synthetic
+1092,Could you explain enquiry email to me?,Contact Information,test,synthetic
+1093,can u tell me about enquiry email,Contact Information,test,synthetic
+1094,Who can explain enquiry email to someone planning to study here?,Contact Information,test,synthetic
+1095,how do i check enqury email,Contact Information,test,synthetic
+1096,what about campus address,Contact Information,test,synthetic
+1097,I would appreciate details regarding campus address.,Contact Information,test,synthetic
+1098,need help with campus address asap,Contact Information,test,synthetic
+1099,Who can explain campus address to someone planning to study here?,Contact Information,test,synthetic
+1100,looking for camps address,Contact Information,test,synthetic
+1101,academic calendar?,General Campus Queries,train,synthetic
+1102,I would appreciate details regarding academic calendar.,General Campus Queries,train,synthetic
+1103,hey how does academic calendar work,General Campus Queries,train,synthetic
+1104,Is there an official guide I can check for updates about academic calendar?,General Campus Queries,train,synthetic
+1105,where do i find aademic calendar,General Campus Queries,train,synthetic
+1106,what about campus overview,General Campus Queries,train,synthetic
+1107,I would appreciate details regarding campus overview.,General Campus Queries,train,synthetic
+1108,can u tell me about campus overview,General Campus Queries,train,synthetic
+1109,Is there an official guide I can check for updates about campus overview?,General Campus Queries,train,synthetic
+1110,how do i check cmpus overview,General Campus Queries,train,synthetic
+1111,what about college history,General Campus Queries,train,synthetic
+1112,I would appreciate details regarding college history.,General Campus Queries,train,synthetic
+1113,got details on college history?,General Campus Queries,train,synthetic
+1114,My parents asked me to find out about college history. Can you help?,General Campus Queries,train,synthetic
+1115,tell me about collee history,General Campus Queries,train,synthetic
+1116,what about campus tour,General Campus Queries,train,synthetic
+1117,Please share information on campus tour.,General Campus Queries,train,synthetic
+1118,need help with campus tour asap,General Campus Queries,train,synthetic
+1119,My parents asked me to find out about campus tour. Can you help?,General Campus Queries,train,synthetic
+1120,tell me about campu tour,General Campus Queries,train,synthetic
+1121,semester start info pls,General Campus Queries,train,synthetic
+1122,I would appreciate details regarding semester start.,General Campus Queries,train,synthetic
+1123,hey how does semester start work,General Campus Queries,train,synthetic
+1124,Is there an official guide I can check for updates about semester start?,General Campus Queries,train,synthetic
+1125,how do i check semster start,General Campus Queries,train,synthetic
+1126,any news on college holidays,General Campus Queries,train,synthetic
+1127,I would appreciate details regarding college holidays.,General Campus Queries,train,synthetic
+1128,got details on college holidays?,General Campus Queries,train,synthetic
+1129,My parents asked me to find out about college holidays. Can you help?,General Campus Queries,train,synthetic
+1130,how do i check colege holidays,General Campus Queries,train,synthetic
+1131,any news on campus life,General Campus Queries,train,synthetic
+1132,Could you explain campus life to me?,General Campus Queries,train,synthetic
+1133,need help with campus life asap,General Campus Queries,train,synthetic
+1134,"As a new student, what should I know about campus life before joining?",General Campus Queries,train,synthetic
+1135,tell me about campu life,General Campus Queries,train,synthetic
+1136,what about college timings,General Campus Queries,train,synthetic
+1137,Where can I learn about college timings?,General Campus Queries,train,synthetic
+1138,got details on college timings?,General Campus Queries,train,synthetic
+1139,My parents asked me to find out about college timings. Can you help?,General Campus Queries,train,synthetic
+1140,how do i check colege timings,General Campus Queries,train,synthetic
+1141,any news on campus map,General Campus Queries,train,synthetic
+1142,Please share information on campus map.,General Campus Queries,train,synthetic
+1143,hey how does campus map work,General Campus Queries,train,synthetic
+1144,Who can explain campus map to someone planning to study here?,General Campus Queries,train,synthetic
+1145,how do i check camus map,General Campus Queries,train,synthetic
+1146,academic year info pls,General Campus Queries,train,synthetic
+1147,I would appreciate details regarding academic year.,General Campus Queries,train,synthetic
+1148,got details on academic year?,General Campus Queries,train,synthetic
+1149,My parents asked me to find out about academic year. Can you help?,General Campus Queries,train,synthetic
+1150,how do i check acadeic year,General Campus Queries,train,synthetic
+1151,what about college ranking,General Campus Queries,train,synthetic
+1152,Please share information on college ranking.,General Campus Queries,train,synthetic
+1153,can u tell me about college ranking,General Campus Queries,train,synthetic
+1154,Is there an official guide I can check for updates about college ranking?,General Campus Queries,train,synthetic
+1155,where do i find colleg ranking,General Campus Queries,train,synthetic
+1156,campus location info pls,General Campus Queries,train,synthetic
+1157,I would appreciate details regarding campus location.,General Campus Queries,train,synthetic
+1158,got details on campus location?,General Campus Queries,train,synthetic
+1159,Who can explain campus location to someone planning to study here?,General Campus Queries,train,synthetic
+1160,how do i check capus location,General Campus Queries,train,synthetic
+1161,any news on college overview,General Campus Queries,train,synthetic
+1162,I would appreciate details regarding college overview.,General Campus Queries,train,synthetic
+1163,hey how does college overview work,General Campus Queries,train,synthetic
+1164,Who can explain college overview to someone planning to study here?,General Campus Queries,train,synthetic
+1165,tell me about colege overview,General Campus Queries,train,synthetic
+1166,campus size?,General Campus Queries,train,synthetic
+1167,I would appreciate details regarding campus size.,General Campus Queries,train,synthetic
+1168,hey how does campus size work,General Campus Queries,train,synthetic
+1169,My parents asked me to find out about campus size. Can you help?,General Campus Queries,train,synthetic
+1170,where do i find camus size,General Campus Queries,train,synthetic
+1171,any news on academic breaks,General Campus Queries,validation,synthetic
+1172,Please share information on academic breaks.,General Campus Queries,validation,synthetic
+1173,hey how does academic breaks work,General Campus Queries,validation,synthetic
+1174,My parents asked me to find out about academic breaks. Can you help?,General Campus Queries,validation,synthetic
+1175,where do i find academi breaks,General Campus Queries,validation,synthetic
+1176,what about college opening,General Campus Queries,validation,synthetic
+1177,Could you explain college opening to me?,General Campus Queries,validation,synthetic
+1178,got details on college opening?,General Campus Queries,validation,synthetic
+1179,"As a new student, what should I know about college opening before joining?",General Campus Queries,validation,synthetic
+1180,looking for collge opening,General Campus Queries,validation,synthetic
+1181,any news on campus directions,General Campus Queries,validation,synthetic
+1182,Please share information on campus directions.,General Campus Queries,validation,synthetic
+1183,hey how does campus directions work,General Campus Queries,validation,synthetic
+1184,Is there an official guide I can check for updates about campus directions?,General Campus Queries,validation,synthetic
+1185,tell me about capus directions,General Campus Queries,validation,synthetic
+1186,what about semester induction,General Campus Queries,test,synthetic
+1187,Could you explain semester induction to me?,General Campus Queries,test,synthetic
+1188,need help with semester induction asap,General Campus Queries,test,synthetic
+1189,My parents asked me to find out about semester induction. Can you help?,General Campus Queries,test,synthetic
+1190,tell me about seester induction,General Campus Queries,test,synthetic
+1191,what about college motto,General Campus Queries,test,synthetic
+1192,Please share information on college motto.,General Campus Queries,test,synthetic
+1193,can u tell me about college motto,General Campus Queries,test,synthetic
+1194,Who can explain college motto to someone planning to study here?,General Campus Queries,test,synthetic
+1195,tell me about collge motto,General Campus Queries,test,synthetic
+1196,campus orientation?,General Campus Queries,test,synthetic
+1197,Could you explain campus orientation to me?,General Campus Queries,test,synthetic
+1198,need help with campus orientation asap,General Campus Queries,test,synthetic
+1199,My parents asked me to find out about campus orientation. Can you help?,General Campus Queries,test,synthetic
+1200,where do i find capus orientation,General Campus Queries,test,synthetic

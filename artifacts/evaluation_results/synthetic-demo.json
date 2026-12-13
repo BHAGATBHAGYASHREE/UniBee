@@ -1,0 +1,32 @@
+[
+  {
+    "question": "What is the final admission deadline?",
+    "expected": "15 July 2027",
+    "answer": "**Sample data · For demonstration only**\n\nClosest source excerpt — it may only partly answer your question.\n\nApplications open 1 December 2026. Early application deadline is 31 January 2027. Scholarship deadline is 31 March 2027. First counselling is 10 April 2027. Regular application deadline is 30 June 2027. Final admission deadline is 15 July 2027. Verification runs 16–25 July 2027. Fee payment deadline is 31 July 2027. Orientation is 3 August 2027. Classes begin 5 August 2027. [1]",
+    "passed": true
+  },
+  {
+    "question": "What is the Monday class timetable CS-05?",
+    "expected": "Applied Data Science",
+    "answer": "**Sample data · For demonstration only**\n\nClosest source excerpt — it may only partly answer your question.\n\nMonday timetable for fourth-year B.Tech CSE, semester VII, CS-05, 2026–27. Room 405, AI Lab 302. 09:00–10:00 Applied Data Science. 10:00–11:00 Machine Learning. 11:15–12:15 Neural Networks. 12:15–13:15 AI Engineering. 14:00–16:00 ML Practical. Break 11:00–11:15. Lunch 13:15–14:00. [1]",
+    "passed": true
+  },
+  {
+    "question": "Who teaches Deep Learning?",
+    "expected": "Meera Joshi",
+    "answer": "**Sample data · For demonstration only**\n\nClosest source excerpt — it may only partly answer your question.\n\nDr. Meera Joshi teaches Deep Learning. FAC003 is a fictional Associate Professor with Ph.D. Artificial Intelligence. Office hours are Mon, Fri 12–1 PM in cabin 403. Fictional email is meera.joshi@example.edu. [1]",
+    "passed": true
+  },
+  {
+    "question": "What is the minimum attendance?",
+    "expected": "75%",
+    "answer": "**Sample data · For demonstration only**\n\nClosest source excerpt — it may only partly answer your question.\n\nAcademic Administration attendance policy effective 1 August 2026. Minimum attendance is 75% per subject and 80% for practicals. Examination eligibility requires the prescribed attendance. Below 75% triggers a warning. Below 65% triggers academic review and parent notification. Divide lectures attended by total lectures conducted and multiply by 100. Ratings are Excellent at 90–100%, Good at 80–89%, Eligible at 75–79%, Warning at 65–74% and Critical below 65%. [1]",
+    "passed": true
+  },
+  {
+    "question": "When do end-semester examinations commence?",
+    "expected": "11 January 2027",
+    "answer": "**Sample data · For demonstration only**\n\nClosest source excerpt — it may only partly answer your question.\n\nEnd-semester examinations commence on 11 January 2027. Published 14 December 2026. [1]",
+    "passed": true
+  }
+]

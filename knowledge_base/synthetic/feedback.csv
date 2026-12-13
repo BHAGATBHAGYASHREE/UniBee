@@ -1,0 +1,31 @@
+id,category,rating,sentiment,synthetic_feedback
+FB001,Teaching,5,Positive,Faculty explain AI concepts using practical examples.
+FB002,Timetable,3,Neutral,"The timetable is manageable, but lecture changes should be communicated earlier."
+FB003,Campus Facilities,4,Positive,Computer laboratories are well equipped.
+FB004,Placements,4,Positive,Mock interviews helped me improve my confidence.
+FB005,Attendance,2,Negative,Attendance corrections take too much time.
+FB006,Administration,3,Neutral,Administrative support is helpful but sometimes slow.
+FB007,Library,5,Positive,The library provides useful academic resources.
+FB008,Cafeteria,2,Negative,More affordable food options are needed.
+FB009,Academic Support,5,Positive,Faculty members are approachable and supportive.
+FB010,Wi-Fi,2,Negative,Internet connectivity is inconsistent in some classrooms.
+FB011,Events,5,Positive,Technical events and hackathons provide good learning opportunities.
+FB012,Timetable,2,Negative,Sudden timetable changes make planning difficult.
+FB013,Curriculum,4,Positive,The curriculum includes useful industry-related technologies.
+FB014,Examination,3,Neutral,Examination schedules should be announced earlier.
+FB015,Placements,5,Positive,Career guidance sessions are informative.
+FB016,Campus Facilities,3,Neutral,More charging points should be available in classrooms.
+FB017,Teaching,4,Positive,Practical assignments improve understanding of theoretical concepts.
+FB018,Administration,2,Negative,Finding the correct department for queries is difficult.
+FB019,Student Support,5,Positive,Project mentors provide helpful guidance.
+FB020,Communication,2,Negative,College announcements are scattered across multiple platforms.
+FB021,Internship,4,Positive,Internship preparation sessions are useful.
+FB022,Attendance,3,Neutral,"Attendance rules are clear, but the ERP needs improvement."
+FB023,Campus Life,5,Positive,The campus environment is friendly and collaborative.
+FB024,Laboratory,4,Positive,AI laboratories support practical learning.
+FB025,Communication,1,Negative,It is difficult to find updated college information quickly.
+FB026,Academic Support,4,Positive,Extra doubt-solving sessions are helpful.
+FB027,Examination,3,Neutral,Assignment and examination deadlines sometimes overlap.
+FB028,Campus Facilities,4,Positive,Classrooms are comfortable and clean.
+FB029,Student Services,2,Negative,Students need a centralized platform for common queries.
+FB030,Overall Experience,5,Positive,"Overall, the learning experience is engaging and practical."

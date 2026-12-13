@@ -1,0 +1,4 @@
+prompt,model,pass_rate,mean_ms,recall_at_k,retrieval_precision,top_source_relevance,citation_accuracy,quote_grounding,mean_prompt_chars,gemini_answers,provider_requests,eligible_cases,verified_correct,verified_success_rate,provider_mean_ms,provider_median_ms,reported_tokens,invalid_outputs,llm_correctness,llm_relevance,llm_groundedness,unsupported_answer_rate,api_failure_rate,feedback
+1,gemini-3.1-flash-lite,1,3199.45574,1,0.78889,0.86667,1,1,1578.66667,13,15,15,13,0.86667,5451.06267,918.43,5306,2,1,1,1,0,0,
+2,gemini-3.1-flash-lite,1,4414.51601,1,0.78889,0.86667,1,1,1760.66667,12,15,15,12,0.8,7576.31933,873.5,6013,3,1,1,1,0,0,
+3,gemini-3.1-flash-lite,1,961.51683,1,0.78889,0.86667,1,1,1926.06667,15,15,15,15,1,1558.798,921.93,6379,0,1,1,1,0,0,

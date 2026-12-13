@@ -1,0 +1,4 @@
+name,units,embedding,dropout,lr,batch,max_epochs,epochs,best_epoch,f1
+Pooling,0,64,0.2,0.005,16,25,17,10,0.8270866194228753
+LSTM,48,96,0.35,0.003,32,35,14,7,0.8210806729473304
+BiLSTM,64,128,0.3,0.001,32,50,15,8,0.8062315603750577

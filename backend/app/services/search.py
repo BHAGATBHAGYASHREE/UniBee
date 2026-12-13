@@ -5,20 +5,14 @@ os.environ.update(
 )
 from pathlib import Path
 from .campus import source
-import chromadb, pymupdf, torch
-from sentence_transformers import SentenceTransformer
+import chromadb, pymupdf
+from .inference import MiniLM
 from fastapi import HTTPException
 from ..models.db import Document, Metadata, root
 from ..security.guards import unsafe
 
-torch.set_num_threads(2)
 lock = threading.RLock()
-encoder = SentenceTransformer(
-    "runtime/encoder"
-    if Path("runtime/encoder").exists()
-    else "sentence-transformers/all-MiniLM-L6-v2",
-    device="cpu",
-)
+encoder = MiniLM()
 index = chromadb.PersistentClient(path=str(root / "vectors")).get_or_create_collection(
     "campus", metadata={"hnsw:space": "cosine"}, embedding_function=None
 )
@@ -82,7 +76,7 @@ def validate(title, pages):
 
 
 def vectors(texts):
-    return encoder.encode(texts, normalize_embeddings=True).tolist()
+    return encoder.encode(texts)
 
 
 def process(s, d):

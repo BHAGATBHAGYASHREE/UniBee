@@ -3,11 +3,11 @@ from typing import Protocol
 from .campus import expand_query
 from .search import retrieve, clean, Path, unsafe
 from ..prompts import build
-import tensorflow as tf
+from .inference import PoolingClassifier
 
 metrics = Path("artifacts/metrics/model.json")
 network = (
-    tf.keras.models.load_model("ai/models/selected.keras", compile=False)
+    PoolingClassifier("ai/models/selected.keras")
     if metrics.exists()
     and Path("ai/models/selected.keras").exists()
     and Path("ai/models/labels.json").exists()
@@ -23,9 +23,7 @@ def predict(q):
         dict(
             zip(
                 labels,
-                network(tf.constant([clean(q).lower()]), training=False)
-                .numpy()[0]
-                .tolist(),
+                network(clean(q)).tolist(),
             )
         )
         if network

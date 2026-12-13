@@ -210,3 +210,13 @@ def test_faculty_titles_are_part_of_cited_sentence():
     for title in ("Dr.", "Prof."):
         sentence = f"{title} Meera Joshi teaches Deep Learning."
         assert verify([{"source": 1, "text": sentence}], [{"text": sentence+" Fictional example."}]) == sentence+" [1]"
+
+
+def test_deployment_predictions_match_saved_keras_results():
+    from backend.app.services.assistant import predict
+
+    with open("artifacts/metrics/predictions.csv") as source:
+        rows = list(csv.DictReader(source))
+    assert len(rows) == 180
+    for row in rows:
+        assert predict(row["question"])["intent"] == row["predicted"]

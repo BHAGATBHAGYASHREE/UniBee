@@ -1,7 +1,7 @@
 import httpx, json, time, re, os
 from typing import Protocol
 from .campus import expand_query
-from .search import retrieve, clean, Path, unsafe
+from .search import examples, retrieve, clean, Path, unsafe
 from ..prompts import build
 from .inference import PoolingClassifier
 
@@ -151,7 +151,19 @@ def respond(q, history=None, provider: Provider | None = None, version=None, *, 
     ):
         query = history[-1] + " " + query
     topic = pred["intent"] if pred["accepted"] else None
-    sources = retrieve(query, topic, demo=True) if demo else retrieve(expand_query(query), topic)
+    # A subject can also occur in notices and timetables. For a teaching
+    # assignment, require a matching faculty entry before showing an excerpt.
+    assignment = re.fullmatch(r"who teaches (.+?)[?.!]*", query) if demo else None
+    if assignment:
+        subject = assignment[1].strip()
+        sources = [
+            dict(title=d["title"], category=d["category"], text=d["pages"][0],
+                 document=d["id"], page=1, date="Synthetic", sample=True)
+            for d in examples() if d["category"] == "Faculty"
+            and d["title"].lower().endswith("faculty directory " + subject)
+        ]
+    else:
+        sources = retrieve(query, topic, demo=True) if demo else retrieve(expand_query(query), topic)
     # Similarity alone cannot distinguish a start date from a closing date.
     for pattern in [
         r"deadline|last date|closing date|due date|closes? on",

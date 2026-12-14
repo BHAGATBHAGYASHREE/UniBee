@@ -220,3 +220,11 @@ def test_deployment_predictions_match_saved_keras_results():
     assert len(rows) == 180
     for row in rows:
         assert predict(row["question"])["intent"] == row["predicted"]
+
+
+def test_deployed_faculty_lookup():
+    for subject in ("Deep Learning", "Machine Learning", "AI Engineering"):
+        result = respond(f"Who teaches {subject}?", demo=True)
+        assert result["sources"][0]["category"] == "Faculty"
+        assert f"teaches {subject}." in result["answer"]
+    assert respond("Who teaches Ancient Poetry?", demo=True)["status"] == "Unanswered"
